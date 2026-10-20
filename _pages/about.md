@@ -39,7 +39,7 @@ I am open to research collaborations and industry internships. Please contact me
 <h2 id="service">Service</h2>
 
 <ul style="margin:0.75rem 0 1rem 0;">
-  <li><strong>Conference Reviewer:</strong> International Conference on Learning Representations (ICLR), Conference on Robot Learning (CoRL), IEEE International Conference on Robotics and Automation (ICRA)</li>
+  <li><strong>Conference Reviewer:</strong> ICLR, CoRL, ICRA</li>
 </ul>
 
 <hr />
