@@ -19,12 +19,28 @@ I am open to research collaborations and industry internships. Please contact me
 
 <hr />
 
+<h2 id="talks">Invited Talks</h2>
+
+<ul style="margin:0.75rem 0 1rem 0;">
+  <li><strong>RoboPapers</strong> &middot; <a href="https://www.youtube.com/watch?v=lYWxqcdHN9M" target="_blank" rel="noopener">Humanoid Everyday</a> &middot; Dec 2025</li>
+</ul>
+
+<hr />
+
 <h2 id="publications">Publications <span class="pub-note" style="font-size:0.66em;font-weight:400;color:var(--global-text-color-light);">(* denotes equal contribution · † denotes corresponding author(s))</span></h2>
 
 <!-- New style rendering if publication categories are defined -->
 {% for post in site.publications reversed %}
   {% include archive-single-publication.html %}
 {% endfor %}
+
+<hr />
+
+<h2 id="service">Service</h2>
+
+<ul style="margin:0.75rem 0 1rem 0;">
+  <li><strong>Conference Reviewer:</strong> International Conference on Learning Representations (ICLR), Conference on Robot Learning (CoRL), IEEE International Conference on Robotics and Automation (ICRA)</li>
+</ul>
 
 <hr />
 
@@ -37,4 +53,3 @@ Talks, Teaching, Portfolio, and Blog sections temporarily disabled.
   <a class="btn btn--primary btn--large" href="{{ '/CV/CV_HongyiJing.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a>
 </div>
   
-<!-- ### Service and leadership -->
