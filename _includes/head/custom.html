@@ -70,4 +70,55 @@
   }
 </script>
 
+<!-- Copy the BibTeX to the clipboard when a publication's Cite button is opened -->
+<script>
+  if (!window.__citeCopyInit) {
+    window.__citeCopyInit = true;
+
+    const copyText = async (text) => {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (err) {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        let ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        area.remove();
+        return ok;
+      }
+    };
+
+    document.addEventListener("click", (event) => {
+      const summary = event.target.closest?.(".pub-cite > summary");
+      if (!summary) return;
+
+      const details = summary.parentElement;
+      if (details.open) return;
+
+      const text = details.querySelector(".citation-box")?.textContent.trim();
+      if (!text) return;
+
+      copyText(text).then((ok) => {
+        if (!ok) return;
+        if (!summary.dataset.label) summary.dataset.label = summary.textContent;
+        summary.textContent = "Copied!";
+        clearTimeout(summary.__citeTimer);
+        summary.__citeTimer = setTimeout(() => {
+          summary.textContent = summary.dataset.label;
+        }, 1500);
+      });
+    });
+  }
+</script>
+
 <!-- end custom head snippets -->
