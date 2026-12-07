@@ -18,13 +18,14 @@ authors:
   - Chuhang Zou†
   - Yue Wang†
 thumb: "/files/thumbs/fast_sam-3d.jpg"
-citation: "@misc{yang2026fastsam3dbody,
-      title={Fast SAM 3D Body: Accelerating SAM 3D Body for Real-Time Full-Body Human Mesh Recovery}, 
-      author={Timing Yang and Sicheng He and Hongyi Jing and Jiawei Yang and Zhijian Liu and Chuhang Zou and Yue Wang},
-      year={2026},
-      eprint={2603.15603},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2603.15603}, 
-}"
+citation: |-
+  @misc{yang2026fastsam3dbody,
+    title={Fast SAM 3D Body: Accelerating SAM 3D Body for Real-Time Full-Body Human Mesh Recovery},
+    author={Timing Yang and Sicheng He and Hongyi Jing and Jiawei Yang and Zhijian Liu and Chuhang Zou and Yue Wang},
+    year={2026},
+    eprint={2603.15603},
+    archivePrefix={arXiv},
+    primaryClass={cs.CV},
+    url={https://arxiv.org/abs/2603.15603},
+  }
 ---

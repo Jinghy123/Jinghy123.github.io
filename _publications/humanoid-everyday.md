@@ -24,10 +24,11 @@ authors:
   - Vitor Guizilini
   - Yue Wang†
 thumb: "/files/thumbs/Humanoid_Everyday.gif"
-citation: "@article{zhao2025humanoid,
-  title={Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation},
-  author={Zhao, Zhenyu and Jing, Hongyi and Liu, Xiawei and Mao, Jiageng and Jha, Abha and Yang, Hanwen and Xue, Rong and Zakharov, Sergey and Guizilini, Vitor and Wang, Yue},
-  journal={arXiv preprint arXiv:2510.08807},
-  year={2025}
-}"
+citation: |-
+  @article{zhao2025humanoid,
+    title={Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation},
+    author={Zhao, Zhenyu and Jing, Hongyi and Liu, Xiawei and Mao, Jiageng and Jha, Abha and Yang, Hanwen and Xue, Rong and Zakharov, Sergey and Guizilini, Vitor and Wang, Yue},
+    journal={arXiv preprint arXiv:2510.08807},
+    year={2025}
+  }
 ---

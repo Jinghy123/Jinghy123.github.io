@@ -25,13 +25,14 @@ authors:
   - Di Huang
   - Yue Wang
 thumb: "/files/thumbs/psi01.gif?v=3e7376ae"
-citation: "@misc{jing2026psi01steerablehumanoidvla,
-      title={${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation},
-      author={Hongyi Jing and Jionghao Wang and Songlin Wei and Weiduo Yuan and Liang Heng and Haoyi Lin and Yunwan Fu and Junsoo Kim and Andrew Park and Xiawei Liu and Muchen Xu and Xin Li and Wenping Wang and Di Huang and Yue Wang},
-      year={2026},
-      eprint={2612.06431},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2612.06431},
-}"
+citation: |-
+  @misc{jing2026psi01steerablehumanoidvla,
+    title={${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation},
+    author={Hongyi Jing and Jionghao Wang and Songlin Wei and Weiduo Yuan and Liang Heng and Haoyi Lin and Yunwan Fu and Junsoo Kim and Andrew Park and Xiawei Liu and Muchen Xu and Xin Li and Wenping Wang and Di Huang and Yue Wang},
+    year={2026},
+    eprint={2612.06431},
+    archivePrefix={arXiv},
+    primaryClass={cs.RO},
+    url={https://arxiv.org/abs/2612.06431},
+  }
 ---
