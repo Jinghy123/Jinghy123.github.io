@@ -53,6 +53,10 @@
   align-items: center !important;
   justify-content: center !important;
   margin: 0 !important;
+  /* 按钮里不显示文本光标 */
+  caret-color: transparent !important;
+  -webkit-user-select: none !important;
+  user-select: none !important;
 }
 
 .pub-cite summary::-webkit-details-marker {
