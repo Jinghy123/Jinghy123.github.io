@@ -3,9 +3,9 @@ title: "Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipula
 collection: publications
 category: conferences
 date: 2026-10-16
-venue: "arXiv preprint (* indicates equal contribution)"
-venue_main: "arXiv preprint, 2026."
-conference_label: "arXiv 2026"
+venue: "arXiv preprint"
+venue_main: "arXiv preprint"
+conference_label: "arXiv preprint"
 paperurl: "https://arxiv.org/abs/2612.06431"
 website: "https://psi-lab.ai/Psi01/"
 authors:
