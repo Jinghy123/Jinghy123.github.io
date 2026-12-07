@@ -3,10 +3,11 @@ title: "Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipula
 collection: publications
 category: conferences
 date: 2026-10-16
-venue: "Under Review"
-venue_main: "Under Review"
-conference_label: "Under Review"
-link_title: false
+venue: "arXiv preprint (* indicates equal contribution)"
+venue_main: "arXiv preprint, 2026."
+conference_label: "arXiv 2026"
+paperurl: "https://arxiv.org/abs/2612.06431"
+website: "https://psi-lab.ai/Psi01/"
 authors:
   - Hongyi Jing*
   - Jionghao Wang*
@@ -24,4 +25,13 @@ authors:
   - Di Huang
   - Yue Wang
 thumb: "/files/thumbs/psi01.gif?v=3e7376ae"
+citation: "@misc{jing2026psi01steerablehumanoidvla,
+      title={${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation},
+      author={Hongyi Jing and Jionghao Wang and Songlin Wei and Weiduo Yuan and Liang Heng and Haoyi Lin and Yunwan Fu and Junsoo Kim and Andrew Park and Xiawei Liu and Muchen Xu and Xin Li and Wenping Wang and Di Huang and Yue Wang},
+      year={2026},
+      eprint={2612.06431},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.06431},
+}"
 ---
