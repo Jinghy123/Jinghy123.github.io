@@ -1,6 +1,7 @@
 ---
 title: "Ψ₀: An Open Foundation Model Towards Universal Humanoid Loco-Manipulation"
 collection: publications
+order: 2
 category: conferences
 date: 2026-03-12
 venue: "arXiv preprint (* indicates equal contribution)"

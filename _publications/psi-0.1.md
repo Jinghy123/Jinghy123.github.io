@@ -1,11 +1,12 @@
 ---
 title: "Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation"
 collection: publications
+order: 1
 category: conferences
 date: 2026-10-16
-venue: "arXiv preprint"
-venue_main: "arXiv preprint"
-conference_label: "arXiv preprint"
+venue: "International Conference on Learning Representations (ICLR)"
+venue_main: "International Conference on Learning Representations (ICLR), 2027."
+conference_label: "ICLR 2027"
 paperurl: "https://arxiv.org/abs/2612.06431"
 website: "https://psi-lab.ai/Psi01/"
 authors:

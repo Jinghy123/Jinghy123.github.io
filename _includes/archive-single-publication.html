@@ -10,7 +10,9 @@
   <dl class="pub" itemscope itemtype="http://schema.org/CreativeWork">
 
     <dt>
-      {% if post.thumb %}
+      {% if post.thumb_video %}
+        <video src="{{ post.thumb_video | relative_url }}"{% if post.thumb %} poster="{{ post.thumb | relative_url }}"{% endif %} class="pub__thumb" style="border-radius:6px; max-width:260px; display:block;" autoplay muted loop playsinline preload="metadata" aria-label="{{ post.conference_label | default: post.venue }}"></video>
+      {% elsif post.thumb %}
         <img src="{{ post.thumb | relative_url }}" alt="{{ post.conference_label | default: post.venue }}" class="pub__thumb" style="border-radius:6px; max-width:260px;">
       {% endif %}
       {% if post.conference_label %}

@@ -1,6 +1,7 @@
 ---
 title: "SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation"
 collection: publications
+order: 4
 category: conferences
 date: 2026-06-08
 venue: "Conference on Robot Learning (CoRL)"

@@ -14,7 +14,8 @@ author_profile: true
 <p class="pub-note" style="font-size:0.8rem;font-weight:400;color:var(--global-text-color-light);">(* denotes equal contribution · † denotes corresponding author(s))</p>
 
 <!-- New style rendering if publication categories are defined -->
-{% for post in site.publications reversed %}
+{% assign sorted_pubs = site.publications | sort: "order" %}
+{% for post in sorted_pubs %}
   {% include archive-single-publication.html %}
 {% endfor %}
 

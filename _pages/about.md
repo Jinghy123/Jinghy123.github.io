@@ -30,7 +30,8 @@ I am open to research collaborations and industry internships. Please contact me
 <h2 id="publications">Publications <span class="pub-note" style="font-size:0.66em;font-weight:400;color:var(--global-text-color-light);">(* denotes equal contribution · † denotes corresponding author(s))</span></h2>
 
 <!-- New style rendering if publication categories are defined -->
-{% for post in site.publications reversed %}
+{% assign sorted_pubs = site.publications | sort: "order" %}
+{% for post in sorted_pubs %}
   {% include archive-single-publication.html %}
 {% endfor %}
 

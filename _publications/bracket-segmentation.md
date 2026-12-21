@@ -1,6 +1,7 @@
 ---
 title: "Coupling Bracket Segmentation and Tooth Surface Reconstruction on 3D Dental Models"
 collection: publications
+order: 7
 category: conferences
 date: 2023-10-01
 venue: "Medical Image Computing and Computer-Assisted Intervention (MICCAI)"

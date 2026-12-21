@@ -1,6 +1,7 @@
 ---
 title: "Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation"
 collection: publications
+order: 3
 category: conferences
 date: 2026-03-10
 venue: "arXiv preprint (* indicates equal contribution)"

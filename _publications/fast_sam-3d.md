@@ -1,6 +1,7 @@
 ---
 title: "Fast SAM 3D Body: Accelerating SAM 3D Body for Real-Time Full-Body Human Mesh Recovery"
 collection: publications
+order: 5
 category: conferences
 date: 2026-03-08
 venue: "arXiv preprint"
