@@ -8,6 +8,7 @@ venue: "International Conference on Learning Representations (ICLR)"
 venue_main: "International Conference on Learning Representations (ICLR), 2027."
 conference_label: "ICLR 2027"
 paperurl: "https://arxiv.org/abs/2612.06431"
+code: "https://github.com/physical-superintelligence-lab/Psi0"
 website: "https://psi-lab.ai/Psi01/"
 authors:
   - Hongyi Jing*
